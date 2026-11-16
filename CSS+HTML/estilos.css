@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../img/fondo.jpg");
+    background-image: url(https://img.freepik.com/foto-gratis/pintura-digital-montana-arbol-colorido-primer-plano_1340-25699.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
