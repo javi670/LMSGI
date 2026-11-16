@@ -1,7 +1,7 @@
-/* Eliminamos el margen por defecto del body para evitar bordes blancos */
+
 body {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: sans-serif;
 }
 
 header {
