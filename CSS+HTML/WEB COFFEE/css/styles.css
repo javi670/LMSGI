@@ -1,0 +1,65 @@
+:root {
+  --fuente-principal: "Courier New", Courier, monospace;
+  --color-fondo-about: #f9f4f4;
+  --color-fondo-menu: #252525;
+  --color-texto-oscuro: #000000;
+  --color-texto-claro: #ffffff;
+}
+
+/* Contenedor centrado (reutilizable) */
+.contenedor {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Título de sección (reutilizable) */
+.titulo-seccion {
+  font-family: var(--fuente-principal);
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+/* ===== ABOUT US ===== */
+.about {
+  background-color: var(--color-fondo-about);
+  color: var(--color-texto-oscuro);
+  font-family: var(--fuente-principal);
+  padding: 100px 20px;
+}
+
+.about-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.about-imagen {
+  flex: 0 0 auto;
+}
+
+.about-imagen img {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-texto {
+  flex: 1 1 320px;
+  text-align: center;
+}
+
+.about-texto .titulo-seccion {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.about-texto p {
+  line-height: 2;
+  margin: 0 auto;
+}
