@@ -121,3 +121,41 @@
   text-align: center;
   margin: 0 auto;
 }
+
+
+/* ===== GALLERY ===== */
+.gallery {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: var(--fuente-principal, "Courier New", Courier, monospace);
+  padding: 80px 20px;
+}
+
+.gallery .titulo-seccion {
+  margin-top: 0;
+  margin-bottom: 48px;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-galeria);
+}
+
+.gallery-item {
+  width: calc((100% - 2 * var(--gap-galeria)) / 3);
+  margin: 0;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
