@@ -4,6 +4,7 @@
   --color-fondo-menu: #252525;
   --color-texto-oscuro: #000000;
   --color-texto-claro: #ffffff;
+  --gap-galeria: 30px;
 }
 
 /* Contenedor centrado (reutilizable) */
@@ -61,5 +62,62 @@
 
 .about-texto p {
   line-height: 2;
+  margin: 0 auto;
+}
+
+/* ===== OUR MENU ===== */
+.menu {
+  background-color: var(--color-fondo-menu);
+  color: var(--color-texto-claro);
+  font-family: var(--fuente-principal);
+  padding: 80px 20px;
+}
+
+.menu .titulo-seccion {
+  margin-top: 0;
+  margin-bottom: 48px;
+}
+
+.menu-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1 1 280px;
+  max-width: 340px;
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 250px;
+  height: auto;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  max-width: 280px;
+  line-height: 1.5;
+  text-align: center;
   margin: 0 auto;
 }
