@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .contenedor1 {
+        height: 300px;
+        border: 3px solid black;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /*he usado justify-content y align-items para centrar 
+        el contenido en el contenedor vertical y horizontalmente*/
+    }
+
+    .contenedor2 {
+        height: 300px;
+        border: 3px solid black;
+        display: flex;
+        justify-content: center;
+        align-items:center
+    }
+
+    .contenedor3 {
+        height: 300px;
+        border: 3px solid black;
+        display: flex;
+        justify-content: flex-end;
+        align-items: stretch;
+    }
+
+    .contenedor4 {
+        height: 300px;
+        border: 3px solid black;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .contenedor5 {
+        height: 300px;
+        border: 3px solid black;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .caja { 
+      width: 80px; 
+      height: 80px; 
+      background: tomato; 
+      color: white; 
+      font: bold 24px sans-serif; 
+      text-align: center; 
+      line-height: 80px; 
+      gap: 10px;
+      /* margin se aplica en cada elemento hijo (empuja hacia afuera alrededor de esa caja y también separa el elemento de los bordes 
+      del contenedor).
+      gap se define en el contenedor padre (display: flex o display: grid) y crea separación solo entre los elementos hijos (en filas y/o columnas)
+      sin añadir hueco extra en los bordes exteriores del contenedor.*/
+    } 
+      
+</style>
+<body>
+  <h3>flex-start</h3>
+  <div class="contenedor1"> 
+    <div class="caja">1</div> 
+  </div>
+    <h3>center</h3>  
+    <div class="contenedor2"> 
+    <div class="caja">1</div> 
+    <div class="caja">2</div> 
+    <div class="caja">3</div> 
+  </div>  
+    <h3>flex-end</h3>
+    <div class="contenedor3"> 
+    <div class="caja">1</div> 
+    <div class="caja">2</div> 
+    <div class="caja">3</div> 
+  </div>  
+    <h3>space-between</h3>
+    <div class="contenedor4"> 
+    <div class="caja">1</div> 
+    <div class="caja">2</div> 
+    <div class="caja">3</div> 
+  </div>  
+    <h3>space-around</h3>
+    <div class="contenedor5"> 
+    <div class="caja">1</div> 
+    <div class="caja">2</div> 
+    <div class="caja">3</div> 
+  </div>  
+</body>
+</html>

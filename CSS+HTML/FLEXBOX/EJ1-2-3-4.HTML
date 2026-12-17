@@ -1,0 +1,42 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>Ejercicio Flexbox</title> 
+  <style> 
+    .contenedor { 
+      border: 3px solid #333; 
+      padding: 10px; 
+      min-height: 300px; 
+      /* Aquí van tus propiedades flex */ 
+      display: flex;
+      /*La direccion de los elementos han cambiado
+      a horizontal*/
+      flex-direction: column-reverse;
+      /*flex-direction: row "principal" - "secundario"*/
+      /*flex-direction: row-reverse "secundario" - "principal"*/
+      /*flex-direction: column "principal"
+                               "secundario"*/
+      /*flex-direction: column-reverse "secundario" 
+                                       "principal"*/
+    } 
+    .caja { 
+      width: 80px; 
+      height: 80px; 
+      background: tomato; 
+      color: white; 
+      font: bold 24px sans-serif; 
+      text-align: center; 
+      line-height: 80px; 
+      margin: 5px; 
+    } 
+  </style> 
+</head> 
+<body> 
+  <div class="contenedor"> 
+    <div class="caja">1</div> 
+    <div class="caja">2</div> 
+    <div class="caja">3</div> 
+  </div> 
+</body> 
+</html>
